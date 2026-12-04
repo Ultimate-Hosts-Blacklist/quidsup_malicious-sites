@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-03T05:31:38.021785",
-    "end_epoch": 1796275898.021785,
+    "end_datetime": "2026-12-04T13:44:20.313743",
+    "end_epoch": 1796391860.313743,
     "issue_link": "https://gitlab.com/quidsup/notrack-blocklists/-/issues/new",
     "link": "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/malware.list",
     "name": "quidsup_malicious-sites",
