@@ -1,19 +1,19 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-27T14:58:58.445805",
-    "end_epoch": 1798383538.445805,
+    "end_datetime": "2026-12-28T18:23:26.886959",
+    "end_epoch": 1798482206.886959,
     "issue_link": "https://gitlab.com/quidsup/notrack-blocklists/-/issues/new",
     "link": "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/malware.list",
     "name": "quidsup_malicious-sites",
-    "previous_end_datetime": "2026-12-26T14:32:59.199369",
-    "previous_end_epoch": 1798295579.199369,
-    "previous_start_datetime": "2026-12-26T14:28:56.451577",
-    "previous_start_epoch": 1798295336.451577,
+    "previous_end_datetime": "2026-12-27T14:58:58.445805",
+    "previous_end_epoch": 1798383538.445805,
+    "previous_start_datetime": "2026-12-27T14:51:38.457039",
+    "previous_start_epoch": 1798383098.457039,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/malware.list",
-    "start_datetime": "2026-12-27T14:51:38.457039",
-    "start_epoch": 1798383098.457039
+    "start_datetime": "2026-12-28T18:14:45.528562",
+    "start_epoch": 1798481685.528562
 }
